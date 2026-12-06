@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Bini 👋
+# Hello, I'm a builder 👋
 
 ### Product-minded software builder creating practical tools for learning, community, and everyday impact.
 
