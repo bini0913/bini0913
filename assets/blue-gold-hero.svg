@@ -1,0 +1,83 @@
+<svg width="1200" height="420" viewBox="0 0 1200 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Blue and gold isometric technology landscape</title>
+  <desc id="desc">An abstract isometric scene with blue glass panels, golden cubes, and a glowing horizon.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#071A3A"/>
+      <stop offset="0.55" stop-color="#0B3B82"/>
+      <stop offset="1" stop-color="#06142F"/>
+    </linearGradient>
+    <linearGradient id="horizon" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#1D6FFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFD166"/>
+      <stop offset="1" stop-color="#1D6FFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="goldTop" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFE7A0"/>
+      <stop offset="1" stop-color="#D99A16"/>
+    </linearGradient>
+    <linearGradient id="goldSide" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#D99A16"/>
+      <stop offset="1" stop-color="#8A5700"/>
+    </linearGradient>
+    <linearGradient id="blueGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#65B5FF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#1768D5" stop-opacity="0.2"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <pattern id="grid" width="80" height="46" patternUnits="userSpaceOnUse" patternTransform="skewY(-28)">
+      <path d="M0 0H80M0 46H80M0 0V46M80 0V46" stroke="#7FB7FF" stroke-opacity="0.11"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="420" rx="28" fill="url(#bg)"/>
+  <ellipse cx="600" cy="320" rx="420" ry="80" fill="#1A72E8" fill-opacity="0.22" filter="url(#soft)"/>
+  <path d="M0 300H1200" stroke="url(#horizon)" stroke-width="2" filter="url(#glow)"/>
+  <path d="M0 290H1200V420H0V290Z" fill="url(#grid)" opacity="0.8"/>
+
+  <g opacity="0.5" stroke="#77BCFF" stroke-width="1">
+    <path d="M92 92L345 235M1108 92L855 235M268 48L466 159M932 48L734 159"/>
+    <circle cx="92" cy="92" r="3" fill="#FFD166" stroke="none"/>
+    <circle cx="1108" cy="92" r="3" fill="#FFD166" stroke="none"/>
+    <circle cx="268" cy="48" r="3" fill="#62B0FF" stroke="none"/>
+    <circle cx="932" cy="48" r="3" fill="#62B0FF" stroke="none"/>
+  </g>
+
+  <g transform="translate(210 160)">
+    <path d="M0 55L110 0L220 55L110 110L0 55Z" fill="url(#blueGlass)" stroke="#8BC8FF" stroke-opacity="0.85"/>
+    <path d="M0 55V150L110 208V110L0 55Z" fill="#0A4DA2" fill-opacity="0.82" stroke="#4C9AF0" stroke-opacity="0.65"/>
+    <path d="M220 55V150L110 208V110L220 55Z" fill="#072E6D" fill-opacity="0.9" stroke="#4C9AF0" stroke-opacity="0.65"/>
+    <path d="M35 72L110 35L185 72L110 110L35 72Z" fill="#071D46" fill-opacity="0.45" stroke="#FFD166" stroke-opacity="0.6"/>
+    <circle cx="110" cy="72" r="10" fill="#FFD166" filter="url(#glow)"/>
+  </g>
+
+  <g transform="translate(475 105)">
+    <path d="M0 82L115 24L230 82L115 140L0 82Z" fill="url(#goldTop)" stroke="#FFF1B8" stroke-width="1.5"/>
+    <path d="M0 82V178L115 236V140L0 82Z" fill="url(#goldSide)"/>
+    <path d="M230 82V178L115 236V140L230 82Z" fill="#B4770B"/>
+    <path d="M56 83L115 53L174 83L115 113L56 83Z" fill="#FFF0B1" fill-opacity="0.75"/>
+    <path d="M115 54V112" stroke="#FFFFFF" stroke-opacity="0.65"/>
+    <circle cx="115" cy="82" r="8" fill="#FFF4C7" filter="url(#glow)"/>
+  </g>
+
+  <g transform="translate(765 174)">
+    <path d="M0 48L100 0L200 48L100 96L0 48Z" fill="url(#blueGlass)" stroke="#8BC8FF" stroke-opacity="0.8"/>
+    <path d="M0 48V136L100 186V96L0 48Z" fill="#0A4DA2" fill-opacity="0.8" stroke="#4C9AF0" stroke-opacity="0.65"/>
+    <path d="M200 48V136L100 186V96L200 48Z" fill="#072E6D" fill-opacity="0.92" stroke="#4C9AF0" stroke-opacity="0.65"/>
+    <path d="M48 49L100 24L152 49L100 74L48 49Z" fill="#123F84" stroke="#FFD166" stroke-opacity="0.7"/>
+  </g>
+
+  <g fill="#FFD166" filter="url(#glow)">
+    <circle cx="376" cy="91" r="3"/><circle cx="847" cy="82" r="3"/><circle cx="1030" cy="219" r="3"/>
+  </g>
+  <g fill="#B6DCFF" opacity="0.8">
+    <circle cx="156" cy="236" r="2"/><circle cx="1022" cy="128" r="2"/><circle cx="650" cy="52" r="2"/><circle cx="557" cy="335" r="2"/>
+  </g>
+  <rect x="32" y="32" width="1136" height="356" rx="22" stroke="#80BFFF" stroke-opacity="0.22"/>
+</svg>

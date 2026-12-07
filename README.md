@@ -1,44 +1,104 @@
 <div align="center">
 
-# Hello, I'm a builder 👋
+<a href="https://github.com/bini0913">
+  <img src="./assets/blue-gold-hero.svg" alt="Blue and gold isometric technology landscape" width="100%" />
+</a>
 
-### Product-minded software builder creating practical tools for learning, community, and everyday impact.
+# Building useful things at the intersection of learning, AI, and human potential.
 
-[![GitHub](https://img.shields.io/badge/GitHub-bini0913-181717?logo=github&logoColor=white)](https://github.com/bini0913)
-[![Focus](https://img.shields.io/badge/Focus-EdTech%20%7C%20AI%20%7C%20Product%20Engineering-2563eb)](https://github.com/bini0913?tab=repositories)
+<a href="https://github.com/bini0913?tab=repositories">Explore repositories</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://github.com/bini0913/ethiomasterminds">See Ethiomasterminds</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://github.com/bini0913?tab=followers">Follow the journey</a>
+
+<br />
+<br />
+
+![Focus](https://img.shields.io/badge/FOCUS-EDTECH%20%7C%20AI%20%7C%20PRODUCT%20ENGINEERING-0B3B82?style=for-the-badge&labelColor=071A3A)
+![Building](https://img.shields.io/badge/BUILDING-ETHIOMASTERMINDs-D99A16?style=for-the-badge&labelColor=071A3A)
 
 </div>
 
 ---
 
-## About me
+## A quick introduction
 
-I build end-to-end digital products that turn ambitious ideas into useful, human-centered experiences. My current focus is the intersection of **education technology, AI-assisted workflows, community products, and full-stack product engineering**.
+I build end-to-end digital products that turn ambitious ideas into clear, useful, human-centered experiences. My current work sits where **education technology, AI-assisted workflows, community products, and full-stack product engineering** meet.
 
-I care about more than shipping screens. I enjoy shaping the product model, designing clear user journeys, connecting interfaces to reliable data systems, and building the operational foundations that help products grow responsibly.
+I care about the whole product: the idea, the interaction model, the data architecture, the operational workflows, the trust boundaries, and the small details that make people want to come back.
 
-- Building **Ethiomasterminds**, a connected learning and school operations platform
-- Exploring how AI can make learning and daily work more useful and personal
-- Interested in product architecture, thoughtful UX, realtime experiences, and reliable systems
-- Always learning, iterating, and turning real problems into better software
+<details>
+<summary><strong>What I am building</strong></summary>
+
+<br />
+
+- **Ethiomasterminds** — a connected learning and school operations platform
+- Better tools for students, teachers, families, and education leaders
+- Practical AI features that support understanding and meaningful progress
+- Product experiences that are useful locally and able to grow globally
+
+</details>
+
+<details>
+<summary><strong>What I care about</strong></summary>
+
+<br />
+
+- Start with the real problem
+- Make complexity feel simple
+- Design for the complete user journey
+- Treat privacy, safety, and reliability as product features
+- Keep learning, measuring, and improving
+
+</details>
 
 ## Featured work
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
 ### [Ethiomasterminds](https://github.com/bini0913/ethiomasterminds)
 
-A unified learning and school operations platform for students, teachers, families, and education leaders. The product brings together guided learning, quizzes, revision, competition, community, school portals, academic oversight, and operational workflows.
+A unified learning and school operations platform bringing together guided learning, quizzes, revision, competition, community, school portals, academic oversight, and operational workflows.
 
-**Focus:** React · TypeScript · Supabase · Postgres · Tailwind CSS · Capacitor · Electron
+`React` `TypeScript` `Supabase` `Postgres` `Tailwind`
+
+</td>
+<td width="50%" valign="top">
 
 ### [Master Minds Design Studio](https://github.com/bini0913/master-minds-design-studio)
 
-A product and interface exploration space for shaping the visual language, interaction patterns, and user experiences behind ambitious digital products.
+A product and interface exploration space for shaping visual language, interaction patterns, and user experiences behind ambitious digital products.
+
+`Product design` `UI systems` `Interaction`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### [OpenJarvis](https://github.com/bini0913/OpenJarvis)
 
-A local-first personal AI project I follow and explore as part of a broader interest in private, capable, and energy-aware computing. The project is maintained upstream by its original community.
+A local-first personal AI project I follow and explore as part of a broader interest in private, capable, and energy-aware computing. Maintained upstream by its original community.
 
-## What I work with
+`Local AI` `Python` `On-device`
+
+</td>
+<td width="50%" valign="top">
+
+### [All repositories](https://github.com/bini0913?tab=repositories)
+
+Explore experiments, prototypes, product ideas, and the systems behind them. Some are early-stage; all reflect a bias toward learning by building.
+
+`Ideas` `Experiments` `Iteration`
+
+</td>
+</tr>
+</table>
+
+## The stack behind the ideas
 
 <div align="center">
 
@@ -56,27 +116,44 @@ A local-first personal AI project I follow and explore as part of a broader inte
 
 </div>
 
-## Product principles
-
-- **Start with the real problem.** Software should reduce friction and create meaningful progress.
-- **Make complexity feel simple.** Strong products hide unnecessary complexity without hiding important control.
-- **Design for the whole journey.** Onboarding, daily use, recovery, trust, and long-term value all matter.
-- **Build with responsibility.** Privacy, access boundaries, safety, and operational reliability are product features.
-- **Keep improving.** The best products are shaped through feedback, measurement, and steady iteration.
-
-## On the horizon
-
-- Evolving Ethiomasterminds into a deeper, more adaptive learning experience
-- Building better tools for teachers, families, and school leadership
-- Exploring practical AI features that support understanding rather than replace it
-- Creating products that are useful locally and able to scale globally
-
-## Connect
-
-The best way to follow what I am building is here on GitHub. Explore the repositories, open an issue, or start a conversation around a useful idea.
+## Navigate the work
 
 <div align="center">
 
-[**Explore my repositories →**](https://github.com/bini0913?tab=repositories)
+| [Learning](https://github.com/bini0913/ethiomasterminds) | [Design](https://github.com/bini0913/master-minds-design-studio) | [AI](https://github.com/bini0913/OpenJarvis) | [Everything](https://github.com/bini0913?tab=repositories) |
+| :---: | :---: | :---: | :---: |
+| Build better learning journeys | Shape better interfaces | Explore local-first intelligence | See the full playground |
+
+</div>
+
+<details>
+<summary><strong>Current direction</strong></summary>
+
+<br />
+
+- Evolving Ethiomasterminds into a deeper, more adaptive learning experience
+- Building better tools for teachers, families, and school leadership
+- Exploring practical AI that supports understanding instead of replacing it
+- Creating products that feel simple on the surface and thoughtful underneath
+
+</details>
+
+<details>
+<summary><strong>How to collaborate</strong></summary>
+
+<br />
+
+If you are interested in education, AI, product design, community tools, or building technology with real-world impact, the best place to start is by exploring the repositories and opening a conversation around a useful idea.
+
+</details>
+
+---
+
+<div align="center">
+
+### Build with purpose. Learn in public. Make the next version better.
+
+[![GitHub](https://img.shields.io/badge/GitHub-bini0913-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bini0913)
+[![Repositories](https://img.shields.io/badge/Repositories-Explore-0B3B82?style=for-the-badge&logo=git&logoColor=white)](https://github.com/bini0913?tab=repositories)
 
 </div>
